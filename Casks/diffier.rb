@@ -1,8 +1,8 @@
 cask "diffier" do
-  version "0.0.15"
-  sha256 "2a1f4788f57e94a1685c175400787e4fba3d103488e4f22a0021a1001c5e6539"
+  version "0.0.16"
+  sha256 "02e741b7577a139d4d65dacc9a73048ff36175a1a100f978f4080539bcc288d2"
 
-  url "https://github.com/afitzgerald/diffier/releases/download/v0.0.15/Diffier-buildv0.0.15-arm64.dmg"
+  url "https://github.com/afitzgerald/diffier/releases/download/v0.0.16/Diffier-buildv0.0.16-arm64.dmg"
   name "Diffier"
   desc "IntelliJ-style Git commit tool window + diff viewer for macOS"
   homepage "https://github.com/afitzgerald/diffier"
